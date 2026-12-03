@@ -31,6 +31,3 @@ BuildWise uses synthetic, benchmark-calibrated data. Its sample estimates are fo
 
 The sentiment analysis results shown here are for VADER and TF-IDF with Naive Bayes. I don’t report a Claude API score because that evaluation was not completed.
 
-## Updating the site
-
-Edit index.html, then commit the change to the main branch. GitHub Pages will publish the updated page from the repository root.
